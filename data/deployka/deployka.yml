@@ -1,0 +1,13 @@
+name: "Deployka"
+description: "Deployka is managed hosting for Telegram and Discord bots, APIs, and small Python or Node.js apps. It builds a container from a ZIP or a GitHub repository and provides HTTPS, logs, and a persistent /data disk. A free plan runs one project for up to 30 days, and paid plans start at $1.09 per 30 days."
+source_url: "https://deployka.dev/"
+category: "Managed PaaS"
+tags:
+  - "freemium"
+  - "docker"
+  - "git"
+  - "python"
+  - "node-js"
+icon_url: "https://icons.duckduckgo.com/ip3/deployka.dev.ico"
+markdown: "## Pricing\n\nFree Nano: 1 project, 128 MB RAM, up to 30 days, no card. Nano: $1.09 per 30 days, 256 MB RAM, 1 GB disk.\n\n## Links\n\n- Website: <https://deployka.dev/>\n- Pricing: <https://deployka.dev/en/pricing>\n"
+updated_at: "2026-12-22 08:00"
